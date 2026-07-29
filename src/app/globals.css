@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-gray-950 antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+}
+
+/* Smooth scrolling for anchor links (About, Services, etc.) */
+html {
+  scroll-behavior: smooth;
+}
