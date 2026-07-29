@@ -1,5 +1,5 @@
 import { UnderConstruction } from "@/components/underconstruction";
 
-export default function GalleryPage() {
+export default function PortfolioPage() {
   return <UnderConstruction />;
 }
