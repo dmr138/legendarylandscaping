@@ -49,7 +49,7 @@ export default function Header() {
           <Link href="/about" className="text-green-700 hover:text-black hover:scale-105 transition-all duration-200 inline-block">About</Link>
           <Link href="/services" className="text-green-700 hover:text-black hover:scale-105 transition-all duration-200 inline-block">Services</Link>
           <Link href="/service-areas" className="text-green-700 hover:text-black hover:scale-105 transition-all duration-200 inline-block">Service Areas</Link>
-          <Link href="/gallery" className="text-green-700 hover:text-black hover:scale-105 transition-all duration-200 inline-block">Gallery</Link>
+          <Link href="/portfolio" className="text-green-700 hover:text-black hover:scale-105 transition-all duration-200 inline-block">Portfolio</Link>
           <Link href="/testimonials" className="text-green-700 hover:text-black hover:scale-105 transition-all duration-200 inline-block">Testimonials</Link>
           <Link href="/contact" className="text-green-700 hover:text-black hover:scale-105 transition-all duration-200 inline-block">Contact</Link>
         </nav>
@@ -97,7 +97,7 @@ export default function Header() {
           <Link href="/about" className={mobileLinkClass} onClick={() => setIsMobileMenuOpen(false)}>About</Link>
           <Link href="/services" className={mobileLinkClass} onClick={() => setIsMobileMenuOpen(false)}>Services</Link>
           <Link href="/service-areas" className={mobileLinkClass} onClick={() => setIsMobileMenuOpen(false)}>Service Areas</Link>
-          <Link href="/gallery" className={mobileLinkClass} onClick={() => setIsMobileMenuOpen(false)}>Gallery</Link>
+          <Link href="/portfolio" className={mobileLinkClass} onClick={() => setIsMobileMenuOpen(false)}>Portfolio</Link>
           <Link href="/testimonials" className={mobileLinkClass} onClick={() => setIsMobileMenuOpen(false)}>Testimonials</Link>
           <Link href="/contact" className={mobileLinkClass} onClick={() => setIsMobileMenuOpen(false)}>Contact</Link>
         </div>
